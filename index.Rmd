@@ -76,7 +76,7 @@ Press <font size=6em>`h`</font> or <font size=6em>`?`</font> to see the remark.j
 
 See the [Credits](#credits) section at the end for information about all of the things I used to make this presentation.
 
-The source code for the presentation is  available on [`r fa(name = "github", fill = "white")` Github ](https://github.com/istmobiome/istmobiome.github.io/tree/master/the-isthmus). 
+The source code for the presentation is  available on [`r fa(name = "github", fill = "white")` Github ](https://github.com/jarrodscott/isthmus-rising). 
 
 I used the [xaringan](https://github.com/yihui/xaringan) package and referred a lot to this [amazing tutorial](https://arm.rbind.io/slides/xaringan.html#1).
 
