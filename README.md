@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/github/1373737656.svg)](https://doi.org/10.5281/zenodo.24869076)
+
 ## How the Isthmus of Panama Changed the World
 
 Slide deck for a public lecture I gave on how the Isthmus of Panama connected two continents and separated two oceans. I used R Markdown and the [xaringan](https://github.com/yihui/xaringan) package to build the slide deck. I reference this [xaringan tutorial](https://arm.rbind.io/slides/xaringan.html#1) a lot. 
@@ -19,4 +21,4 @@ This repository uses a dual-licensing model to cover both software/code and inst
 * **Text, Visuals, and Presentations:** All written instructional content, diagrams, visuals, slide decks, and rendered HTML web pages are licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You are free to share and adapt this material for any purpose, provided you give appropriate credit.
 
 ### How to Cite
-If you use these workflows, code, or visuals in your research or teaching, please cite the associated publication and/or this repository.
+If you use these workflows, code, or visuals in your research or teaching, please cite the associated publication and/or this repository's [![DOI](https://zenodo.org/badge/github/1373737656.svg)](https://doi.org/10.5281/zenodo.24869076).
